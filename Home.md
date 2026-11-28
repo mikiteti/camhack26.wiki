@@ -1,6 +1,6 @@
 # Meme Exchange API
 
-Base URL: `http://localhost:3000/api` (or wherever the backend is deployed). All requests and responses are JSON. The code lives in [`backend/`](https://github.com/mikiteti/camhack26/tree/master/backend); run it with `docker compose up --build` from the repo root.
+Base URL: `http://localhost:3000/api` (or wherever the backend is deployed). All requests and responses are JSON. The code lives in [`backend/`](https://github.com/mikiteti/camhack26/tree/master/backend). **To run it locally, see [[Local setup]]** (short version: `docker compose -f docker-compose.dev.yml up`, which mounts the code and reloads on save).
 
 ## Authentication
 
