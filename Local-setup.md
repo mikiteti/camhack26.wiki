@@ -75,7 +75,7 @@ All optional, set as environment variables (see `backend/.env.example`):
 | `STARTING_AURA` | `10000` | Aura each new user gets |
 | `SESSION_DAYS` | `7` | How long a login lasts |
 | `TRADE_FEE` | `0.01` | AMM fee per trade (1%) |
-| `INITIAL_SHARE_RESERVE` | `10000` | Shares in each new stock's pool; bigger means steadier prices |
+| `INITIAL_SHARE_RESERVE` | `1000000` | Shares in each new stock's pool; bigger means steadier prices |
 
 ## Troubleshooting
 
