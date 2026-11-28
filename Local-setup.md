@@ -72,7 +72,7 @@ All optional, set as environment variables (see `backend/.env.example`):
 | `DB_PATH` | `./data/exchange.db` | SQLite database file |
 | `CORS_ORIGIN` | `http://localhost:5173` | Frontend origin(s) allowed to send cookies |
 | `COOKIE_SECURE` | `false` | Set to `true` once served over HTTPS |
-| `STARTING_AURA` | `10000` | Aura each new user gets |
+| `STARTING_AURA` | `1000000` | Aura each new user gets |
 | `SESSION_DAYS` | `7` | How long a login lasts |
 | `TRADE_FEE` | `0.01` | AMM fee per trade (1%) |
 | `INITIAL_SHARE_RESERVE` | `1000000` | Shares in each new stock's pool; bigger means steadier prices |
